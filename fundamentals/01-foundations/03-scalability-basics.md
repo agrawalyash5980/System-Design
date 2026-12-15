@@ -129,9 +129,9 @@ flowchart TB
 
 1. **Single server.** Web app and database on one machine. Fine for early stages.
 2. **Separate database.** The database moves to its own machine so each tier can be sized independently.
-3. **Load balancer and multiple app servers.** App servers are made stateless and replicated behind a load balancer. This also removes the app tier as a single point of failure.
+3. **Load balancer and multiple app servers.** App servers are made stateless and replicated behind a [load balancer](../02-networking-and-communication/04-load-balancing.md). This also removes the app tier as a single point of failure.
 4. **Cache and read replicas.** Most traffic is reads. A cache serves hot data from memory, and read replicas copy the primary database to spread read queries. Writes still go to one primary.
-5. **CDN.** Images, scripts, video, and other static assets are served from edge locations near users.
+5. **CDN.** Images, scripts, video, and other static assets are served from edge locations near users. See [CDNs](../02-networking-and-communication/06-cdns.md).
 6. **Queues and workers.** Slow tasks (sending email, processing video, generating reports) move off the request path into background workers fed by a message queue.
 7. **Sharding.** When write volume or data size outgrows one primary database, data is partitioned across several databases by some key.
 8. **Services and multiple regions.** The application is split into independently deployed services, and the system runs in several regions for latency and disaster tolerance.

@@ -104,9 +104,9 @@ flowchart LR
 
 | Component | Role |
 |---|---|
-| DNS | Maps names to IP addresses; can also route users to the nearest region. |
-| CDN | Serves static and cacheable content from locations close to users. |
-| Load balancer | Spreads requests across servers and removes unhealthy ones. |
+| [DNS](../02-networking-and-communication/01-how-the-web-works.md#dns) | Maps names to IP addresses; can also route users to the nearest region. |
+| [CDN](../02-networking-and-communication/06-cdns.md) | Serves static and cacheable content from locations close to users. |
+| [Load balancer](../02-networking-and-communication/04-load-balancing.md) | Spreads requests across servers and removes unhealthy ones. |
 | Application servers | Run business logic; ideally stateless so they can be added or removed freely. |
 | Cache | Keeps frequently read data in memory to cut latency and database load. |
 | Database | Durable, queryable storage of record. |

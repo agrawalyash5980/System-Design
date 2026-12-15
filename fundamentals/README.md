@@ -8,13 +8,13 @@ The sections are ordered so each one builds on the ones before it. Topics that d
 - [Scalability basics](01-foundations/03-scalability-basics.md)
 - [Availability and reliability](01-foundations/04-availability-and-reliability.md)
 
-## 2. Networking and communication
-- How the web works: DNS, TCP/UDP, HTTP/1.1, HTTP/2, HTTP/3, TLS
-- API styles: REST, gRPC, GraphQL
-- Real-time communication: polling, long polling, WebSockets, Server-Sent Events
-- Load balancing
-- Proxies and API gateways
-- CDNs
+## 2. [Networking and communication](02-networking-and-communication/README.md)
+- [How the web works](02-networking-and-communication/01-how-the-web-works.md): DNS, TCP/UDP, HTTP/1.1, HTTP/2, HTTP/3, TLS
+- [API styles](02-networking-and-communication/02-api-styles.md): REST, gRPC, GraphQL
+- [Real-time communication](02-networking-and-communication/03-real-time-communication.md): polling, long polling, WebSockets, Server-Sent Events
+- [Load balancing](02-networking-and-communication/04-load-balancing.md)
+- [Proxies and API gateways](02-networking-and-communication/05-proxies-and-api-gateways.md)
+- [CDNs](02-networking-and-communication/06-cdns.md)
 
 ## 3. Data storage
 - SQL vs NoSQL
